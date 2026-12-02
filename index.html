@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Selected work by Rolando Tin Huerta Jr., systems architect, technical founder, and author.">
+<title>Rolando Tin Huerta Jr. — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="site.css" rel="stylesheet">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast frame">
+  <a href="./" class="name">Rolando Tin Huerta Jr.</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#downloads">Downloads</a></nav>
+  <a class="resume" href="https://sharkfilet.github.io/rolando-huerta-portfolio/#resume">Résumé ↗</a>
+</header>
+<main id="main" class="frame">
+  <section class="intro" aria-labelledby="headline">
+    <div><h1 id="headline">Building the infrastructure<br class="wide"> behind human possibility.</h1><p>Systems architect · Technical founder · Author</p></div>
+    <div class="orbital" aria-hidden="true"><div class="planet"></div><i></i><i></i><i></i></div>
+  </section>
+  <section id="work" class="console" aria-label="Selected work">
+    <div class="tabs" role="tablist" aria-label="Projects" aria-orientation="vertical">
+      <button type="button" role="tab" id="tab-shark" aria-selected="false" aria-controls="shark" tabindex="-1">SharkFilet, Inc.</button>
+      <button type="button" role="tab" id="tab-ark" aria-selected="true" aria-controls="ark">Star Keep: The Ark</button>
+      <button type="button" role="tab" id="tab-art" aria-selected="false" aria-controls="art" tabindex="-1">Visual Archive</button>
+    </div>
+    <article class="project" id="shark" role="tabpanel" aria-labelledby="tab-shark" tabindex="0" hidden>
+      <img src="assets/sharkfilet-banner.jpg" alt="SharkFilet creator commerce platform artwork" loading="lazy" width="1500" height="600">
+      <div class="caption"><div><h2>SharkFilet, Inc.</h2><p>CreatorOS, EmotiConnect, and SharkCare.</p></div><div class="actions"><a href="https://sharkfilet.com/">Visit SharkFilet ↗</a><a href="https://youtu.be/Gd_Nyo2YE4E">Watch demo ↗</a></div></div>
+    </article>
+    <article class="project" id="ark" role="tabpanel" aria-labelledby="tab-ark" tabindex="0">
+      <img src="assets/star-keep-wide.jpg" alt="Star Keep: The Ark promotional artwork" fetchpriority="high" width="1500" height="600">
+      <div class="caption"><div><h2>Star Keep: The Ark</h2><p>A playable RPG and a sci-fi universe spanning books, manga, and music.</p></div><div class="actions"><a href="https://sharkfilet.itch.io/star-keep-the-ark">Play RPG ↗</a><a href="https://sharkfilet.github.io/rolando-huerta-portfolio/assets/downloads/star-keep-visual-bible.pdf" download>Visual Bible ↓</a></div></div>
+    </article>
+    <article class="project" id="art" role="tabpanel" aria-labelledby="tab-art" tabindex="0" hidden>
+      <img src="assets/digital-reflection.jpg" alt="Digital Reflection, artwork by Rolando Huerta" loading="lazy" width="1500" height="600">
+      <div class="caption"><div><h2>Visual Archive</h2><p>Original digital artwork, visual studies, and fine-art prints.</p></div><div class="actions"><a href="https://fineartamerica.com/profiles/rolando-huerta">Explore prints ↗</a></div></div>
+    </article>
+  </section>
+  <div class="index">
+    <section id="experience">
+      <h2 class="label">Selected experience</h2>
+      <details><summary>SharkFilet, Inc.</summary><p>Founder, CEO &amp; Chief Systems Architect. Building CreatorOS, EmotiConnect, and SharkCare.</p></details>
+      <details><summary>Star Keep Transmedia Universe</summary><p>Creator, lore architect, and lead author across the published novels, RPG, and soundtrack.</p></details>
+      <details><summary>RBFCU</summary><p>Senior Mortgage Closer &amp; Transaction Specialist. Directed closing and legal review for 700+ transactions.</p></details>
+    </section>
+    <section id="downloads">
+      <h2 class="label">Downloads</h2>
+      <a class="row" href="https://sharkfilet.github.io/rolando-huerta-portfolio/resume/Rolando_Huerta_Resume_2026_Master.pdf" download>2026 Résumé <span aria-hidden="true">↓</span></a>
+      <a class="row" href="https://sharkfilet.github.io/rolando-huerta-portfolio/assets/downloads/star-keep-visual-bible.pdf" download>Star Keep Visual Bible <span aria-hidden="true">↓</span></a>
+      <details><summary>OST Liner Notes</summary><div id="liner-notes"></div></details>
+    </section>
+  </div>
+  <footer class="contact"><h2>Let’s build what’s next.</h2><div><a href="https://www.linkedin.com/in/rolandohuerta">LinkedIn ↗</a><a href="mailto:rolando.t.huerta@gmail.com">Email ↗</a></div></footer>
+</main>
+<section class="dock" aria-label="Star Keep soundtrack player">
+  <div class="dock-inner frame">
+    <div class="now"><img src="assets/star-keep-wide.jpg" alt="" width="52" height="52"><div><strong>Star Keep Retro OST</strong><span id="track-title" aria-live="polite"></span></div></div>
+    <div class="transport"><button id="previous" type="button" aria-label="Previous track">◀Ⅰ</button><button id="play" type="button" aria-label="Play soundtrack">▶</button><button id="next" type="button" aria-label="Next track">Ⅰ▶</button></div>
+    <div class="progress"><input type="range" id="seek" min="0" max="100" value="0" aria-label="Playback position" disabled><output id="time" for="seek">0:00 / –:––</output></div>
+    <button id="open-tracks" class="track-button" type="button" aria-haspopup="dialog">Tracklist ↑</button>
+  </div>
+  <audio id="audio" preload="none"></audio>
+  <p id="audio-error" role="status" hidden></p>
+</section>
+<dialog id="tracks" aria-labelledby="track-heading">
+  <div class="dialog-head"><h2 id="track-heading">Star Keep Retro OST</h2><form method="dialog"><button type="submit" aria-label="Close tracklist">×</button></form></div>
+  <p>31 tracks across two volumes</p>
+  <div id="track-list"></div>
+</dialog>
+</body>
+</html>
